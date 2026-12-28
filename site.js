@@ -3,7 +3,7 @@
 const one = (sel, root = document) => root.querySelector(sel);
 const all = (sel, root = document) => [...root.querySelectorAll(sel)];
 const mail = one('#mail').textContent.trim();
-const whatsapp = (message) => 'https://wa.me/919448504010?text=' + encodeURIComponent(message);
+const whatsapp = (message) => 'https://wa.me/919482486537?text=' + encodeURIComponent(message);
 const menu = one('#navigation');
 const menuToggle = one('.menu-toggle');
 
